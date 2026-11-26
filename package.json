@@ -1,10 +1,10 @@
 {
   "name": "Projectron",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "A local MCP server for AI-powered computer automation, including filesystem, terminal, browser, document, process, and project workspace tools.",
+  "author": "Tarikul Islam",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "nest build",
